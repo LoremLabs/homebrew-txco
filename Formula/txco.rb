@@ -1,38 +1,38 @@
 class Txco < Formula
   desc "Programmable event chassis for composing operations with txcl"
   homepage "https://github.com/loremlabs/thanks-computer"
-  version "0.2.76"
+  version "0.2.77"
   license "MPL-2.0"
 
   # Prebuilt kegs from the release. Pouring one skips Homebrew's
   # build-from-source checks, so no Command Line Tools are needed.
   bottle do
-    root_url "https://github.com/loremlabs/thanks-computer/releases/download/v0.2.76"
-    sha256 cellar: :any_skip_relocation, arm64_monterey: "0042933e3e4af1c003ad2db5d7e94ecf801c14426c971119b3143970183d2a35"
-    sha256 cellar: :any_skip_relocation, monterey:       "316765d00d60e4dc5263237dd4496518d88db3daee78566f2548fcdefb7f4e27"
-    sha256 cellar: :any_skip_relocation, arm64_linux:    "6c71f0420d2b580efb124e15a49313b3182967108616a09fffb49fe900c74d82"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:   "9cd9bcc7a6f6275a045bb97c6e46c81ac9169f9b4deb9e959e172da623170459"
+    root_url "https://github.com/loremlabs/thanks-computer/releases/download/v0.2.77"
+    sha256 cellar: :any_skip_relocation, arm64_monterey: "1efe68cb14bd8f8f1c3427d5f68bb5c17442be7079b0e735d644c98588516bd9"
+    sha256 cellar: :any_skip_relocation, monterey:       "ecdf22cea6e42a5c8fe193d53607a302e1aeb69cc2e4debbc9c79b2429f8b4fb"
+    sha256 cellar: :any_skip_relocation, arm64_linux:    "621c8b6b816bdcdf0cc1b4208369bc6328b314c04847a1e4a85d835c9c33a71e"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:   "da71ef8cf80c6b60bcadf886195b904182b4feed7b484c79674cb5017b60cd49"
   end
 
   on_macos do
     on_arm do
-      url "https://github.com/loremlabs/thanks-computer/releases/download/v0.2.76/txco_0.2.76_darwin_arm64.tar.gz"
-      sha256 "7e1e365e1ca0d8a7733c8afc22eeb712b6abeaf72206ba99e09a7462a07be6c4"
+      url "https://github.com/loremlabs/thanks-computer/releases/download/v0.2.77/txco_0.2.77_darwin_arm64.tar.gz"
+      sha256 "d71be5c8b3d8004ac46807023268c919e791463556e6da9ee490d729526b288c"
     end
     on_intel do
-      url "https://github.com/loremlabs/thanks-computer/releases/download/v0.2.76/txco_0.2.76_darwin_amd64.tar.gz"
-      sha256 "611bf9cf3f9715dbe45f390f7870405ebe1cbd25d2b954fe4700347e02a89463"
+      url "https://github.com/loremlabs/thanks-computer/releases/download/v0.2.77/txco_0.2.77_darwin_amd64.tar.gz"
+      sha256 "6decceeb1d363b16ae242b829cbba7b9e239393113f9c964884b640dee5a2bdf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/loremlabs/thanks-computer/releases/download/v0.2.76/txco_0.2.76_linux_arm64.tar.gz"
-      sha256 "438422db5e1a122b8aea99ae249509f8830ea56624b4636d303bdfd46cf41449"
+      url "https://github.com/loremlabs/thanks-computer/releases/download/v0.2.77/txco_0.2.77_linux_arm64.tar.gz"
+      sha256 "f4ccfaf4485f7f4653a845171cfd14ab51a5f9ee70855b1cd772833d9de14f74"
     end
     on_intel do
-      url "https://github.com/loremlabs/thanks-computer/releases/download/v0.2.76/txco_0.2.76_linux_amd64.tar.gz"
-      sha256 "3a1c8d244ec1dfe85a501ac93b2487a846ff192be03c3b600741f11a065ed5be"
+      url "https://github.com/loremlabs/thanks-computer/releases/download/v0.2.77/txco_0.2.77_linux_amd64.tar.gz"
+      sha256 "c64fddb68eb4f1ae98f30f7f1c159dcc46d24d677b14ff1e639c86cbff462749"
     end
   end
 
